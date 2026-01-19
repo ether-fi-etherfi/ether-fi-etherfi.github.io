@@ -1,0 +1,146 @@
+{
+  "settings": {
+    "name": "ether-fi-etherfi",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "5.9.18",
+    "siteFonts": [],
+    "favicon": "@PROJECT_PATH@/assets/images/etherfi-favicon.png",
+    "imageResize": false,
+    "usedWebp": false,
+    "robotsSwitcher": true,
+    "sitemapSwitcher": true,
+    "sitemapSwitcherAuto": "on",
+    "siteUrl": "https://ether-fi-etherfi.github.io/",
+    "cookiesAlert": false,
+    "gdpr": false,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://ether-fi-etherfi.github.io/sitemap.xml/",
+    "uniqCompNum": 2,
+    "versionPublish": "5.9.18"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "Ether.Fi - Secure Ethereum Staking | ether.fi",
+        "meta_descr": "Explore Ether.fi, a decentralized Ethereum liquid staking and restaking protocol leveraging EigenLayer to unlock capital efficiency and shared security.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://www.ether.fi/\"><img src=\"@PROJECT_PATH@/assets/images/ether-fi.png\" alt=\"Ether Fi\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "v8JdUko00m",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-0"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\">\n            <b><a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.Fi</a> - Secure Ethereum Staking | ether.fi</b></h3>\n          <div class=\"row card-box align-left\">\n            \n            \n            \n            <div class=\"item features-without-image col-12 active\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.fi</a>: A New Frontier in Ethereum Staking and DeFi</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">\n                  Ether.fi is a decentralized liquid staking and restaking protocol built on the Ethereum blockchain that aims to revolutionize how users stake ETH and interact with decentralized finance (DeFi). By combining self-custody, liquidity, and multi-layered yield generation, Ether.fi represents one of the most innovative developments in the Ethereum ecosystem today.<br><br>What Is <a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.fi</a>?<br><br>At its core, Ether.fi allows users to stake Ethereum (ETH) while retaining control over their private keys — a key distinction from many traditional or centralized staking services. When users deposit ETH into the protocol, they receive a liquid staking token known as eETH (Ether.fi Staked ETH), representing their staked ETH plus accumulated rewards.<br>Unlike simple staking platforms, Ether.fi also automatically restakes the staked ETH through EigenLayer — a secondary protocol that repurposes staked assets to secure additional networks and services — thereby generating additional rewards with minimal user intervention.<br><br>How <a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.fi</a> Works<br><br><a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.fi </a>integrates several advanced mechanisms:<br><br>Non-custodial staking: Users retain control of their validator keys and withdrawal credentials, enhancing security and decentralization compared to custodial solutions.<br>Liquid staking with eETH: When you stake ETH, you get eETH tokens in return. These tokens remain tradable and usable across DeFi applications, preserving liquidity that would otherwise be locked.<br>Restaking via EigenLayer: The protocol automatically restakes ETH through EigenLayer, enabling additional yield streams beyond traditional Ethereum staking rewards.<br><br>Automated DeFi strategies: Services like <a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.fi’s</a> Liquid Vaults deploy assets across DeFi strategies to seek further yield, with multi-restaking options and support for synthetic assets like eUSD.<br><br>Together, these features create multiple layers of potential returns: base ETH staking yield, restaking rewards from EigenLayer, and additional income via DeFi integrations.<br><br><br>Protocol and Tokenomics<br><br><a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.fi</a> is governed by its native token, ETHFI, which allows holders to vote on protocol changes, treasury allocations, staking services, and roadmap priorities. The token has a fixed supply of 1 billion, distributed among contributors, treasury, ecosystem incentives, partnerships, and user airdrops designed to grow participation.<br><br>Governance through ETHFI aims to align community participation with the long-term development of the protocol while maintaining decentralization and transparency.<br><br>Use Cases and Applications<br><br>Beyond the core staking mechanics, <a href=\"https://ether-fi-etherfi.github.io/\" class=\"text-primary\">Ether.fi</a> is expanding into broader financial utility:<br><br>DeFi composability: eETH and related tokens can be used across hundreds of DeFi protocols, such as lending, trading, and yield farming.<br><br>Liquid assets: Users can hold, trade, or deploy staked assets without locking them up, addressing one of the main drawbacks of traditional staking.<br><br>Crypto-linked payments: Ether.fi has introduced products like the <a href=\"https://ether-fi-etherfi.github.io/\" class=\"text-primary\">Ether.fi</a> Cash Card, enabling users to spend or borrow against their crypto holdings with rewards like cashback — signaling a push toward real-world finance integration.<br><br>This blend of on-chain staking infrastructure with off-chain utilities suggests Ether.fi is positioning itself not just as a DeFi protocol but as a crypto-native financial ecosystem.<br><br>Security and Decentralization<br><br>Security is a critical focus for <a href=\"https://ether-fi-etherfi.github.io/\" class=\"text-primary\">Ether.fi</a>. The protocol implements non-custodial design principles so users always maintain ownership of their assets. Smart contracts are audited by industry auditors, and transparency measures such as proof-of-reserves help ensure user confidence in asset backing.<br><br>Decentralization efforts include supporting permissionless node operations and distributed validator key technologies to reduce central points of control and enhance Ethereum’s security.<br><br>The Bigger Picture<br><br><a href=\"https://ether-fi-etherfi.github.io/\" class=\"text-primary\">Ether.fi</a> sits at the intersection of several major trends in the blockchain space:<br><br>Liquid staking dominance: With growing demand for flexible staking solutions, liquid staking protocols like Ether.fi help unlock liquidity while securing networks.<br><br>Restaking innovations: The ability to earn rewards for securing not just Ethereum but additional protocols via EigenLayer represents a shift toward more composable, utility-rich staking models.<br><br>DeFi and traditional finance fusion: By integrating real-world payment tools and financial services, <a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.fi</a> is part of a broader movement to bring decentralized assets into everyday use.<br><br>Conclusion<br><br><a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.fi</a> is redefining what Ethereum staking can look like — combining non-custodial control, liquidity, multi-layered yields, and expanding financial utilities to build a robust, user-centric protocol. As the ecosystem evolves, Ether.fi’s blend of decentralization, financial innovation, and DeFi composability positions it as a key player in the next chapter of Ethereum’s growth.<br>\n                </p>\n              </div>\n            </div>\n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "v8JdVpSnQY",
+          "_anchor": "article07-1",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
